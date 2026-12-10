@@ -1,0 +1,17 @@
+{
+  "name": "My Vertical",
+  "short_name": "My Vertical",
+  "description": "Mesure de la détente verticale par vidéo au ralenti : CMJ, squat jump, drop jump, RSI, 10/5, asymétrie, profil force-vitesse.",
+  "lang": "fr",
+  "start_url": "./index.html#tests",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111418",
+  "theme_color": "#111418",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
